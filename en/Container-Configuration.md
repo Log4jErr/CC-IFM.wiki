@@ -1,4 +1,4 @@
-[中文](zh/容器配置与大箱子) | [English](en/Container-Configuration)
+[中文](https://github.com/Log4jErr/CC-IFM/wiki/zh/容器配置与大箱子) | [English](https://github.com/Log4jErr/CC-IFM/wiki/en/Container-Configuration)
 
 # Container configuration and the big chest
 
@@ -53,4 +53,4 @@
 - Q: Items listed in "Resources" have no icon and their names are not in my language.
 - A: Item and fluid icons come from outside sources, so missing icons for obscure items cannot be fixed (do not worry - every vanilla Minecraft item and the items of a few well-known modpacks are definitely there). You can enable the translate button in the top right corner to machine-translate the names.
 
-Next: [Auto-crafting](en/Auto-Crafting)
+Next: [Auto-crafting](https://github.com/Log4jErr/CC-IFM/wiki/en/Auto-Crafting)

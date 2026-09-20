@@ -1,4 +1,4 @@
-[中文](zh/简介) | [English](en/Introduction)
+[中文](https://github.com/Log4jErr/CC-IFM/wiki/zh/简介) | [English](https://github.com/Log4jErr/CC-IFM/wiki/en/Introduction)
 
 # Introduction
 
@@ -6,4 +6,4 @@
 - If you know Applied Energistics 2 well: IFM gives you pattern-based auto-crafting that works in a similar way (and is more powerful in some places). This wiki keeps using AE2 items as analogies wherever the two are alike.
 - IFM depends on CC:Tweaked and on nothing else - no other mod is required.
 
-Next: [Networking](en/Networking) · [安装 (中文)](zh/组网)
+Next: [Networking](https://github.com/Log4jErr/CC-IFM/wiki/en/Networking) · [安装 (中文)](https://github.com/Log4jErr/CC-IFM/wiki/zh/组网)

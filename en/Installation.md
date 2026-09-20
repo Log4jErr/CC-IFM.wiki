@@ -1,4 +1,4 @@
-[中文](zh/安装) | [English](en/Installation)
+[中文](https://github.com/Log4jErr/CC-IFM/wiki/zh/安装) | [English](https://github.com/Log4jErr/CC-IFM/wiki/en/Installation)
 
 # Installation
 
@@ -36,4 +36,4 @@ ifm_bundle
 ## Example
 - In the example from the previous page there are three advanced computers: switch each of them on and run the command from "Installing from the internet". That is the whole installation.
 
-Next: [Launching](en/Launching)
+Next: [Launching](https://github.com/Log4jErr/CC-IFM/wiki/en/Launching)

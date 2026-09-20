@@ -1,4 +1,4 @@
-[中文](zh/组网) | [English](en/Networking)
+[中文](https://github.com/Log4jErr/CC-IFM/wiki/zh/组网) | [English](https://github.com/Log4jErr/CC-IFM/wiki/en/Networking)
 
 # Networking
 
@@ -58,4 +58,4 @@ Here is an example of a correct IFM system, containing:
 - Once configured, this example network can do process-driven crafting-table crafting, smelting, brewing and mechanical-arm assembly, and it can extract from and insert into containers.
 - The rest of this wiki keeps using this example.
 
-Next: [Installation](en/Installation)
+Next: [Installation](https://github.com/Log4jErr/CC-IFM/wiki/en/Installation)

@@ -1,4 +1,4 @@
-[中文](zh/启动) | [English](en/Launching)
+[中文](https://github.com/Log4jErr/CC-IFM/wiki/zh/启动) | [English](https://github.com/Log4jErr/CC-IFM/wiki/en/Launching)
 
 # Launching
 
@@ -57,4 +57,4 @@ https://log4jerr.github.io/CC-IFM/frontend
 - Enter the room name and click connect.
 - After that, everything you do with IFM happens in this web terminal.
 
-Next: [Container configuration](en/Container-Configuration)
+Next: [Container configuration](https://github.com/Log4jErr/CC-IFM/wiki/en/Container-Configuration)

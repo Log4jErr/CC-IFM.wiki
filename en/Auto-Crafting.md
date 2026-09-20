@@ -1,4 +1,4 @@
-[中文](zh/自动合成) | [English](en/Auto-Crafting)
+[中文](https://github.com/Log4jErr/CC-IFM/wiki/zh/自动合成) | [English](https://github.com/Log4jErr/CC-IFM/wiki/en/Auto-Crafting)
 
 # Auto-crafting
 
