@@ -29,7 +29,7 @@ Warning: never let two computers on the same wired network run IFMMaster.
 
 ## Minimum setup to run
 - One advanced computer running IFMMaster anywhere in the wired network is enough for IFM to work.
-- IFMWorker raises the number of parallel tasks; the master itself has 32 parallel slots.
+- IFMWorker raises the number of parallel tasks; the master has 32 parallel slots of its own too, but the "master does tasks itself" switch in the web settings is **off by default** (the master only works on its own while no IFMWorker is online).
 - IFMCrafter provides dedicated crafting-table crafting. If you have another way to craft at a crafting table, it is not your only option.
 
 ## Starting the server at boot

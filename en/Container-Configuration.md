@@ -37,7 +37,7 @@
 - Sooner or later you mix storage containers: in many modpacks you use drawers (one item type each, but lots of it) together with chests (many item types, but less of each).
 - Just make all of them storage containers for IFM. IFM treats them the same and starts compacting automatically when free slots run low.
 - Compaction matters because, for example, a small amount of an item in a drawer while a large amount of the same item sits in a chest wastes a lot of space - or because items are scattered across many chests. IFM moves them to a better place for you, which beats tidying up by hand.
-- You can configure the free-slot percentage that triggers compaction. It defaults to compacting when less than 10% of slots are free; set it to 0 to disable automatic compaction, or to 1 (100%) to always compact.
+- You can configure the free-slot percentage that triggers compaction. It defaults to compacting when less than 30% of slots are free; set it to 0 to disable automatic compaction, or to 1 (100%) to always compact.
 
 ## Workload
 - By now the load shown on the IFM web page should no longer be 0 (you need at least one IFMWorker for load information to show up), because IFM scans container contents regularly and moving items and fluids creates pressure too.
